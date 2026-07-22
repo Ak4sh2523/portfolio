@@ -95,28 +95,28 @@ const androidProjects = [
     name: 'Parent Control',
     icon: 'P',
     description: 'Parental monitoring application built using Kotlin with a polished Android UI focused on privacy and usability.',
-    tech: ['Kotlin', 'Firebase', 'MVVM', 'Material 3'],
+    tech: ['Kotlin', 'Firebase'],
     badge: 'Private Project'
   },
   {
     name: 'HVAC Toolkit',
-    icon: '❄️',
+    icon: 'H',
     description:
       'Developed enterprise Android features for the HVAC Toolkit used internally within Lennox India Technology Centre. Contributed to feature implementation, UI enhancements, and application improvements while working in a corporate development environment. Due to company confidentiality, the source code and repository cannot be shared.',
-    tech: ['Kotlin', 'SQLite', 'Material UI'],
+    tech: ['Kotlin'],
     badge: 'Corporate Project • Proprietary'
   },
   {
-    name: 'App Scanner',
-    icon: '🔎',
+    name: 'APK Scanner',
+    icon: 'A',
     description:
       'Android application designed to scan installed applications and display package information, permissions, and application details for security analysis. Built as a cybersecurity utility for educational purposes.',
     tech: ['Kotlin', 'Android SDK', 'Material Design'],
     badge: 'Private Project'
   },
   {
-    name: 'Expense Calculator',
-    icon: '💰',
+    name: 'I-Expense',
+    icon: 'I',
     description:
       'Built a unique mobile-first expense calculator using HTML, CSS, and JavaScript with a fully responsive app-like interface. Designed specifically for smartphones, providing a lightweight Progressive Web App experience for tracking and calculating expenses.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
